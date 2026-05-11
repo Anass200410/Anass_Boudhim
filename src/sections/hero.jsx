@@ -126,7 +126,7 @@ export default function Hero() {
         {/* Bouton Resume */}
         <Reveal delay={0.8}>
           <a 
-            href="/src/assets/cvAnass.pdf"  
+            href="/src/assets/ho.pdf"  
             download="Anass_Boudhim_CV.pdf"
             className="group flex items-center gap-2 px-6 py-3 bg-white/5 border border-white/10 rounded-full text-sm font-medium hover:bg-white hover:text-black transition-all duration-300 backdrop-blur-md shadow-lg"
           >
